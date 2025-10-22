@@ -44,6 +44,7 @@ public class Login extends JFrame implements ActionListener {
         jPasswordField.setBackground(new Color(255,179,0));
         add(jPasswordField);
 
+
         ImageIcon imageIcon = new ImageIcon(ClassLoader.getSystemResource("icon/login.png"));
         Image i1 = imageIcon.getImage().getScaledInstance(500,500,Image.SCALE_DEFAULT);
         ImageIcon imageIcon1 = new ImageIcon(i1);
@@ -91,7 +92,7 @@ public class Login extends JFrame implements ActionListener {
                 ResultSet resultset = c.statement.executeQuery(q);
 
                 if(resultset.next()){
-                    new test();
+                    new Reception();
                     setVisible(false);
 
 
